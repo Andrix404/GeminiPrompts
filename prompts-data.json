@@ -1,0 +1,15 @@
+{
+  "prompts": [
+    {
+      "title": "Test Prompt",
+      "prompt": "Make this image more artistic",
+      "category": "artistic",
+      "description": "Test description",
+      "id": "1759472250787",
+      "date": "2025-10-03"
+    }
+  ],
+  "lastUpdated": "2025-10-03T06:17:30.787Z",
+  "totalPrompts": 1,
+  "version": "1.0"
+}

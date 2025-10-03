@@ -1,0 +1,27 @@
+{
+  "name": "gemini-prompts-gallery",
+  "version": "1.0.0",
+  "description": "A web gallery for sharing Gemini AI prompts with before/after images",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "gemini-ai",
+    "prompts",
+    "gallery",
+    "image-editing",
+    "ai-art"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

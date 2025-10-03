@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Prompts Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fas fa-sparkles"></i>
+                <h1>Gemini Prompts</h1>
+            </div>
+            <div class="nav-actions">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search prompts..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+                <button class="add-prompt-btn" id="addPromptBtn">
+                    <i class="fas fa-plus"></i>
+                    Share Prompt
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Discover Amazing Gemini AI Photo Edits</h2>
+            <p>Share and explore creative prompts that transform images with Google's Gemini AI</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" id="promptCount">0</span>
+                    <span class="stat-label">Prompts</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="userCount">0</span>
+                    <span class="stat-label">Contributors</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+            <button class="filter-btn" data-filter="landscape">Landscape</button>
+            <button class="filter-btn" data-filter="artistic">Artistic</button>
+            <button class="filter-btn" data-filter="enhancement">Enhancement</button>
+        </div>
+    </section>
+
+    <!-- Prompts Gallery -->
+    <section class="gallery" id="promptsGallery">
+        <div class="gallery-container">
+            <!-- Sample prompts will be loaded here -->
+        </div>
+    </section>
+
+    <!-- Submit Prompt Modal -->
+    <div class="modal" id="submitModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Share Your Gemini Prompt</h3>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            <form class="prompt-form" id="promptForm">
+                <div class="form-group">
+                    <label for="promptTitle">Prompt Title</label>
+                    <input type="text" id="promptTitle" name="title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="promptText">Gemini Prompt</label>
+                    <textarea id="promptText" name="prompt" rows="4" required
+                              placeholder="Enter the exact prompt you used with Gemini AI..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="promptCategory">Category</label>
+                    <select id="promptCategory" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="portrait">Portrait Edit</option>
+                        <option value="landscape">Landscape Edit</option>
+                        <option value="artistic">Artistic Style</option>
+                        <option value="enhancement">Enhancement</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="beforeImage">Before Image</label>
+                        <input type="file" id="beforeImage" name="beforeImage" accept="image/*" required>
+                        <div class="image-preview" id="beforePreview"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="afterImage">After Image (Gemini Output)</label>
+                        <input type="file" id="afterImage" name="afterImage" accept="image/*" required>
+                        <div class="image-preview" id="afterPreview"></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="promptDescription">Description (Optional)</label>
+                    <textarea id="promptDescription" name="description" rows="3"
+                              placeholder="Describe the transformation or any tips..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Share Prompt</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Gemini Prompts Gallery. Share your creative AI edits with the community.</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">About</a>
+                <a href="#" class="footer-link">Privacy</a>
+                <a href="#" class="footer-link">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
